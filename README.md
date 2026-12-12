@@ -1,7 +1,7 @@
 # H-O
 
-Finance professional who builds software: accounting engines, AI agent tooling, and interfaces that
-look designed, not generated.
+Senior Software Engineer and Senior AI Engineer. I build accounting engines, AI agent tooling, and
+interfaces that look designed, not generated.
 
 ## Open source
 
