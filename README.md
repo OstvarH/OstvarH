@@ -1,14 +1,28 @@
 # H-O
 
-Senior Software Engineer and Senior AI Engineer. I build accounting engines, AI agent tooling, and
-interfaces that look designed, not generated.
+**Senior Software Engineer · Senior AI Engineer**
 
-## Open source
+I design and build the software that runs the finance and administration side of a business:
+back-office applications that replace manual work, and AI agents that take over the repetitive parts
+of accounting and office operations.
 
-- **[unvibe](https://github.com/OstvarH/unvibe)** — a skill for Claude Code, Codex and Antigravity
-  that turns vibecoded, AI-looking UI into a designed interface.
-- **[ledger-core](https://github.com/OstvarH/ledger-core)** — a small, strict double-entry accounting
-  engine for TypeScript.
-- **[polyphony](https://github.com/OstvarH/polyphony)** — local-first AI agent orchestration: describe
-  a project, get a plan of agents, models and dependencies, approve it, and watch the agents build it
-  live.
+### Focus
+
+- **Office automation:** turning manual, spreadsheet-driven processes into reliable, auditable
+  workflows: data entry, approvals, reconciliations, reporting and document handling.
+- **Financial applications:** commissions, payroll, accounts payable and receivable, general ledger
+  and trust accounting, built on exact money arithmetic and a complete audit trail.
+- **AI in operations:** agents that read documents, prepare entries and reports, and hand the
+  decision to a person wherever judgement is needed.
+- **Modernisation:** moving businesses off ageing desktop systems onto secure, multi-tenant cloud
+  applications, with every record of their history carried over intact.
+
+### Principles
+
+- **Correct to the cent:** double-entry, integer money, every change audited and reversible.
+- **Secure by default:** tenant isolation, least privilege, data kept where it belongs.
+- **Built for daily use:** fast, clear interfaces that people actually want to work in.
+
+### Stack
+
+TypeScript · Node.js · NestJS · PostgreSQL · React · Docker · AI agents and LLM tooling
