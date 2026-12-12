@@ -1,16 +1,14 @@
-## Hi there 👋
+# H-O
 
-<!--
-**OstvarH/OstvarH** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Finance professional who builds software: accounting engines, AI agent tooling, and interfaces that
+look designed, not generated.
 
-Here are some ideas to get you started:
+## Open source
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **[unvibe](https://github.com/OstvarH/unvibe)** — a skill for Claude Code, Codex and Antigravity
+  that turns vibecoded, AI-looking UI into a designed interface.
+- **[ledger-core](https://github.com/OstvarH/ledger-core)** — a small, strict double-entry accounting
+  engine for TypeScript.
+- **[polyphony](https://github.com/OstvarH/polyphony)** — local-first AI agent orchestration: describe
+  a project, get a plan of agents, models and dependencies, approve it, and watch the agents build it
+  live.
