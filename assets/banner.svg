@@ -1,29 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 590" role="img" aria-labelledby="t d">
-<title id="t">H-O, Senior Software Engineer and Senior AI Engineer</title>
-<desc id="d">Architecture: Multi-tenant SaaS, data models, API design. Backend: TypeScript, Node.js, NestJS, PostgreSQL, Redis. Frontend: React, Next.js, Tailwind CSS, design systems. AI engineering: Agents, orchestration, tool use, model routing. Quality: Unit, end-to-end and property-based testing. Delivery: Docker, CI/CD, security, observability.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 440" role="img" aria-labelledby="t">
+<title id="t">H-O. Senior Software Engineer. Senior AI Engineer.</title>
 <defs>
-<linearGradient id="gold" gradientUnits="userSpaceOnUse" x1="0" y1="20" x2="1000" y2="190">
-<stop offset="0" stop-color="#9A6A16"/><stop offset=".09" stop-color="#E9BE4F"/><stop offset=".17" stop-color="#FFF3B8"/><stop offset=".25" stop-color="#D9A02F"/><stop offset=".4" stop-color="#A87418"/><stop offset=".58" stop-color="#D9A02F"/><stop offset=".74" stop-color="#FFEFA6"/><stop offset=".86" stop-color="#E3B243"/><stop offset="1" stop-color="#B9831F"/></linearGradient>
+<linearGradient id="gold" gradientUnits="userSpaceOnUse" x1="230" y1="40" x2="770" y2="280"><stop offset="0" stop-color="#8A5C12"/><stop offset="0.12" stop-color="#E3B243"/><stop offset="0.24" stop-color="#FFF3B8"/><stop offset="0.36" stop-color="#D9A02F"/><stop offset="0.5" stop-color="#97661A"/><stop offset="0.64" stop-color="#E3B243"/><stop offset="0.76" stop-color="#FFF3B8"/><stop offset="0.88" stop-color="#D9A02F"/><stop offset="1" stop-color="#8A5C12"/></linearGradient>
+<linearGradient id="line" gradientUnits="userSpaceOnUse" x1="56" y1="0" x2="944" y2="0"><stop offset="0" stop-color="#8A5C12"/><stop offset="0.12" stop-color="#E3B243"/><stop offset="0.24" stop-color="#FFF3B8"/><stop offset="0.36" stop-color="#D9A02F"/><stop offset="0.5" stop-color="#97661A"/><stop offset="0.64" stop-color="#E3B243"/><stop offset="0.76" stop-color="#FFF3B8"/><stop offset="0.88" stop-color="#D9A02F"/><stop offset="1" stop-color="#8A5C12"/></linearGradient>
 <linearGradient id="shine"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".95"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
-<clipPath id="n"><text x="54" y="142" font-family="Georgia,'Times New Roman',serif" font-size="132">H-O</text></clipPath><clipPath id="r"><text x="944" y="92" font-family="Georgia,'Times New Roman',serif" font-size="34" text-anchor="end">Senior Software Engineer</text><text x="944" y="138" font-family="Georgia,'Times New Roman',serif" font-size="34" text-anchor="end">Senior AI Engineer</text></clipPath>
-<style>.s{transform:translateX(-300px);animation:s 8s ease-in-out infinite}@keyframes s{0%,10%{transform:translateX(-300px)}45%,100%{transform:translateX(1200px)}}@media(prefers-reduced-motion:reduce){.s{animation:none}}</style>
+<clipPath id="n"><text x="500" y="236" font-family="Georgia,'Times New Roman',serif" font-weight="700" font-size="230" text-anchor="middle">H-O</text></clipPath>
+<style>.s{transform:translateX(-300px);animation:s 9s ease-in-out infinite}@keyframes s{0%,15%{transform:translateX(-300px)}45%,100%{transform:translateX(1200px)}}@media(prefers-reduced-motion:reduce){.s{animation:none}}</style>
 </defs>
-<rect width="1000" height="590" rx="10" fill="#000"/>
-<rect x="1.5" y="1.5" width="997" height="587" rx="9" fill="none" stroke="url(#gold)" stroke-width="3"/>
-<g fill="url(#gold)"><text x="54" y="142" font-family="Georgia,'Times New Roman',serif" font-size="132">H-O</text><g font-family="Georgia,'Times New Roman',serif" font-size="34" text-anchor="end"><text x="944" y="92">Senior Software Engineer</text><text x="944" y="138">Senior AI Engineer</text></g><rect x="56" y="186" width="888" height="3"/></g>
-<g clip-path="url(#n)"><rect class="s" y="0" width="170" height="180" fill="url(#shine)"/></g>
-<g clip-path="url(#r)"><rect class="s" y="0" width="170" height="180" fill="url(#shine)"/></g>
-<g font-size="27">
-<text x="56" y="240" font-family="Georgia,'Times New Roman',serif" fill="#E9BE4F">Architecture</text><text x="296" y="240" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif" fill="#F6F1E2">Multi-tenant SaaS, data models, API design</text>
-<path d="M56 260H944" stroke="#4A3A14" stroke-width="1.5"/>
-<text x="56" y="298" font-family="Georgia,'Times New Roman',serif" fill="#E9BE4F">Backend</text><text x="296" y="298" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif" fill="#F6F1E2">TypeScript, Node.js, NestJS, PostgreSQL, Redis</text>
-<path d="M56 318H944" stroke="#4A3A14" stroke-width="1.5"/>
-<text x="56" y="356" font-family="Georgia,'Times New Roman',serif" fill="#E9BE4F">Frontend</text><text x="296" y="356" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif" fill="#F6F1E2">React, Next.js, Tailwind CSS, design systems</text>
-<path d="M56 376H944" stroke="#4A3A14" stroke-width="1.5"/>
-<text x="56" y="414" font-family="Georgia,'Times New Roman',serif" fill="#E9BE4F">AI engineering</text><text x="296" y="414" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif" fill="#F6F1E2">Agents, orchestration, tool use, model routing</text>
-<path d="M56 434H944" stroke="#4A3A14" stroke-width="1.5"/>
-<text x="56" y="472" font-family="Georgia,'Times New Roman',serif" fill="#E9BE4F">Quality</text><text x="296" y="472" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif" fill="#F6F1E2">Unit, end-to-end and property-based testing</text>
-<path d="M56 492H944" stroke="#4A3A14" stroke-width="1.5"/>
-<text x="56" y="530" font-family="Georgia,'Times New Roman',serif" fill="#E9BE4F">Delivery</text><text x="296" y="530" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif" fill="#F6F1E2">Docker, CI/CD, security, observability</text>
-</g>
+<rect width="1000" height="440" fill="#000"/>
+<g fill="url(#gold)"><text x="500" y="236" font-family="Georgia,'Times New Roman',serif" font-weight="700" font-size="230" text-anchor="middle">H-O</text></g>
+<g clip-path="url(#n)"><rect class="s" y="0" width="190" height="300" fill="url(#shine)"/></g>
+<rect x="56" y="308" width="888" height="4" fill="url(#line)"/>
+<g font-family="Georgia,'Times New Roman',serif" font-size="36" fill="#F1D58A"><text x="56" y="376">Senior Software Engineer</text><text x="944" y="376" text-anchor="end">Senior AI Engineer</text></g>
 </svg>
