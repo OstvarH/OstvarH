@@ -10,4 +10,4 @@
 
 TypeScript, Node.js, NestJS, PostgreSQL, Redis, React, Next.js, Docker.
 
-### Exact to the cent. Secure by default. Finished.
+
